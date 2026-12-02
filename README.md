@@ -11,7 +11,7 @@
 
 ## Репозиторії та матеріали ДЗ
 
-Додайте посилання на репозиторії й конкретні файли або прогони, що підтверджують висновки в LRA та Evidence Map.
+Посилання нижче ведуть до репозиторіїв ДЗ і конкретних доказів, які підтверджують висновки в LRA та Evidence Map.
 
 | Тема | Репозиторій ДЗ | Основний доказ |
 | --- | --- | --- |
@@ -28,3 +28,7 @@
 | L12 | [HW12 або l12](https://github.com/olya-ferents/HW12) | Власний/запасний артефакт спільної перевірки рушія |
 | L13 | [paypilot-l13-eval](https://github.com/sergeytkachenko/paypilot-l13-eval) | [Gate evidence](https://github.com/sergeytkachenko/paypilot-l13-eval/blob/main/docs/gate-evidence.md) |
 | L14 | [paypilot-l14-eval](https://github.com/olya-ferents/paypilot-l14-eval) | [Heal report](https://github.com/olya-ferents/paypilot-l14-eval/blob/lab/l14-olya/evals/healer/heal_report.md) |
+
+## Декларація використання ШІ
+
+Copilot SDK у VS Code допомагав оформлювати Markdown-файли й перевіряти посилання. Числа, висновки, вердикт і вибір рішень спираються на власні лабораторні артефакти й прогони автора. ШІ не додавав цифри, яких немає в ДЗ, не підганяв результати під очікування й не замінив перевірку власними даними.
