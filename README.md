@@ -26,7 +26,7 @@
 | L10 | [HW9](https://github.com/olya-ferents/HW9) | [Рекомендація щодо судді](https://github.com/olya-ferents/HW9/blob/main/model-selection-recommendation.md) |
 | L11 | [HW10-check або l11](https://github.com/olya-ferents/HW10) | Власний/запасний артефакт AI-допомоги й mutation testing |
 | L12 | [HW12 або l12](https://github.com/olya-ferents/HW12) | Власний/запасний артефакт спільної перевірки рушія |
-| L13 | [paypilot-l13-eval](https://github.com/sergeytkachenko/paypilot-l13-eval) | [Gate evidence](https://github.com/sergeytkachenko/paypilot-l13-eval/blob/main/docs/gate-evidence.md) |
+| L13 | [paypilot-l13-eval](https://github.com/olya-ferents/paypilot-l13-eval) | [Gate evidence](https://github.com/olya-ferents/paypilot-l13-eval/blob/main/docs/gate-evidence.md); [Gate policy](https://github.com/olya-ferents/paypilot-l13-eval/blob/main/docs/gate-policy.md) |
 | L14 | [paypilot-l14-eval](https://github.com/olya-ferents/paypilot-l14-eval) | [Heal report](https://github.com/olya-ferents/paypilot-l14-eval/blob/lab/l14-olya/evals/healer/heal_report.md) |
 
 ## Декларація використання ШІ
