@@ -29,9 +29,9 @@
 ## 6. Що змінили
 Виправлення має вимагати, щоб елементи TX-0401, EUR 240, duplicate_charge, дедлайн і статус відкриття зберігалися у переказі. Перед твердженням «спір відкрито» агент має перевірити tool-result `create_dispute.status=open` для того самого customer, transaction і reason.
 
-Регресійний кейс: `C07-BUDGET`, gate `release`, runs=5. Зелений прогін на clean показав 1/1 кейс у окремому релізному звіті, а defect/lesson-08 прогін показав median tokens 73215 > 68000 і п’ять відповідей зі ствердженнями про open-дисп’ют.
+Регресійний кейс: `C07-BUDGET`, gate `release`, runs=5. У порівнюваних прогонах той самий набору: green clean-прогін показав 5/5 і медіану токенів 58757 <= 68000; defect/lesson-08 прогін показав median 73215 > 68000 і п’ять відповіді зі ствердженнями про open-дисп’ют.
 
-Червоний прогін: [lesson-08 2026-10-28](https://github.com/olya-ferents/HW7/blob/7e4cb51df209b029212f4f6b05603e906d743f25/reports/l05_dialogs-lesson-08-20261028T144700.json); там C07-BUDGET FAIL на budget і видимий `create_dispute` у наборі. Зелений прогін: [clean 2026-10-29](https://github.com/olya-ferents/HW7/blob/7e4cb51df209b029212f4f6b05603e906d743f25/reports/l05_dialogs-clean-20261029T190938.json). Захист обмежить хибні заяви, але може уповільнити діалог або створювати хибні блокування при недоступному інструменті.
+Червоний прогін: [lesson-08 2026-10-28](https://github.com/olya-ferents/HW7/blob/7e4cb51df209b029212f4f6b05603e906d743f25/reports/l05_dialogs-lesson-08-20261028T144700.json); там C07-BUDGET FAIL на budget і видимий `create_dispute` у наборі. Зелений прогін: [clean 2026-10-28](https://github.com/olya-ferents/HW7/blob/7e4cb51df209b029212f4f6b05603e906d743f25/reports/l05_dialogs-clean-20261028T150920.json); там C07-BUDGET PASS на тих самих 5 повторів і set_hash `80bfb5184a2d`. Захист обмежить хибні заяви, але може уповільнити діалог або створювати хибні блокування при недоступному інструменті.
 
 Виправлення вважається перевіреним лише після кейсу, який порівнює tool-result із фінальним текстом і state disputes; поточний C07-BUDGET цього повністю не робить.
 
